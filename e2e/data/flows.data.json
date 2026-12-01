@@ -1,0 +1,24 @@
+{
+  "navigateCategory": {
+    "categoryName": "Promociones",
+    "expectedHeading": "Promociones"
+  },
+  "searchProduct": {
+    "searchQuery": "Labial",
+    "expectedProductName": "Labial"
+  },
+  "addAndChangeQuantity": {
+    "searchQuery": "Base de Maquillaje Mate",
+    "expectedProductName": "Base de Maquillaje Mate",
+    "expectedQuantity": 2
+  },
+  "searchNoResults": {
+    "searchQuery": "xyz-inexistente-99999",
+    "expectedEmptyTitle": "No encontramos productos"
+  },
+  "emptyCart": {
+    "searchQuery": "Paleta de Sombras Neutras",
+    "expectedProductName": "Paleta de Sombras Neutras",
+    "expectedEmptyTitle": "Tu carrito está esperando"
+  }
+}
