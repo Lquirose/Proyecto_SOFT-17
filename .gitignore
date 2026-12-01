@@ -147,3 +147,7 @@ public/
 .svelte-kit
 
 # End of https://www.toptal.com/developers/gitignore/api/dotenv,node
+
+### Playwright (E2E) ###
+e2e/reports/
+playwright/.cache/
