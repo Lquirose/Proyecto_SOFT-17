@@ -9,7 +9,11 @@
     "seed": "node src/seed/seed.js",
     "dev": "node scripts/dev.js",
     "dev:api": "nodemon src/server.js",
-    "start": "node src/server.js"
+    "start": "node src/server.js",
+    "test:e2e": "playwright test",
+    "test:e2e:auth": "playwright test e2e/specs/auth",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:report": "playwright show-report e2e/reports/html"
   },
   "engines": {
     "node": ">=20.19.0"
@@ -29,7 +33,14 @@
     "playwright": "^1.65.2"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.1",
     "jest": "^30.5.2",
     "nodemon": "^3.1.14"
+  },
+  "jest": {
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "/e2e/"
+    ]
   }
 }

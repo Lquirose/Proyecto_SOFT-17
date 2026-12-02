@@ -9,5 +9,5 @@
     "skipLibCheck": true,
     "resolveJsonModule": true
   },
-  "include": ["**/*.ts"]
+  "include": ["**/*.ts", "pages/CartPage.js", "pages/CatalogPage.js", "pages/HeaderComponent.js", "specs/catalog/distrito-cosmetico.spec.js"]
 }
