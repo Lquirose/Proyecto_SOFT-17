@@ -1,0 +1,32 @@
+{
+  "mensajes": {
+    "compraExitosa": "¡Compra realizada exitosamente!",
+    "requiereSesion": "Inicia sesión para finalizar tu compra.",
+    "faltanDatosEntrega": "Ingresa un teléfono y una dirección de entrega.",
+    "carritoVacioTitulo": "Tu carrito está esperando",
+    "sinPedidos": "Aún no has realizado compras"
+  },
+  "entrega": {
+    "telefono": "8888-1234",
+    "direccion": "San José, Barrio Escalante, 100 m norte del parque"
+  },
+  "productoCompra": { "id": 11, "nombre": "Exfoliante de Café" },
+  "productoPedido": { "id": 16, "nombre": "Crema de Manos Karité", "estadoInicial": "Pendiente" },
+  "checkoutInvalido": [
+    { "caso": "teléfono vacío", "telefono": "", "direccion": "San José, Barrio Escalante" },
+    { "caso": "dirección vacía", "telefono": "8888-1234", "direccion": "" },
+    { "caso": "teléfono y dirección vacíos", "telefono": "", "direccion": "" }
+  ],
+  "productoCheckoutInvalido": { "id": 16, "nombre": "Crema de Manos Karité" },
+  "admin": {
+    "correo": "admin@distritocosmetico.com",
+    "password": "Admin123456"
+  },
+  "nuevoProducto": {
+    "prefijoNombre": "Producto E2E",
+    "categoria": "Maquillaje",
+    "precio": "12345",
+    "stock": "7",
+    "descripcion": "Producto creado por la prueba E2E de administración"
+  }
+}
