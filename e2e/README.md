@@ -17,7 +17,7 @@ e2e/
 
 - **Pages**: cada clase define sus localizadores en el constructor y expone acciones (`login`, `register`, `logout`) y verificaciones reutilizables (`expectOnLoginTab`, `expectShowsUser`). Las pruebas nunca usan selectores directamente.
 - **Data-driven**: los casos negativos recorren las filas de `data/*.json`. Para agregar un caso se añade una fila, sin tocar código. Los marcadores `{unico}` y `{registrado}` se reemplazan en tiempo de ejecución por un correo nuevo o el de un usuario recién registrado.
-- **Esperas**: solo assertions de Playwright (`expect(...).toBeVisible()`, `toHaveURL`, ...), que reintentan hasta un tiempo máximo. No hay esperas fijas.
+- **Esperas**: principalmente assertions de Playwright (`expect(...).toBeVisible()`, `toHaveURL`, ...), que reintentan hasta un tiempo máximo. Solo hay dos pausas breves (300 y 450 ms) en el catálogo y el header, por el debounce de la aplicación.
 - **Logs y reportes**: cada acción se registra como paso (consola y reporte HTML). Si una prueba falla se guardan captura, video y traza en `e2e/reports/`.
 
 ## Ejecución
